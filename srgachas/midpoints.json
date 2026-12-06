@@ -16297,5 +16297,644 @@
         "rarity": 4,
         "name": "[Violet Battlefield Shadow] Mito",
         "weapon_type": "Passive"
+    },
+    "6000667": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Guardian of the East] Argo",
+        "weapon_type": "Dagger"
+    },
+    "6000668": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Guardian of the South] Yuuki",
+        "weapon_type": "Passive"
+    },
+    "6000669": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Guardian of the West] Kirito",
+        "weapon_type": "1H Sword"
+    },
+    "6000670": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Guardian of the North] Sachi",
+        "weapon_type": "2H Spear"
+    },
+    "6001803": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Fierce Tiger Strike] Yuuki",
+        "weapon_type": "Passive"
+    },
+    "6001804": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Graceful Predator] Leafa",
+        "weapon_type": "1H Sword"
+    },
+    "6001805": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Tiger's Mighty Axe] Agil",
+        "weapon_type": "2H Axe"
+    },
+    "6001806": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Dragon & Tiger Pincer] Silica",
+        "weapon_type": "Dagger"
+    },
+    "6002003": {
+        "midpoint": [
+            15,
+            130
+        ],
+        "rarity": 4,
+        "name": "[Jet-Black Mediator] Kirito",
+        "weapon_type": "Passive"
+    },
+    "6002004": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Black Sheep in Pure White] Leafa",
+        "weapon_type": "1H Sword"
+    },
+    "6002005": {
+        "midpoint": [
+            15,
+            134
+        ],
+        "rarity": 4,
+        "name": "[Pisces in a Sea of Stars] Koharu",
+        "weapon_type": "Dagger"
+    },
+    "6002006": {
+        "midpoint": [
+            15,
+            132
+        ],
+        "rarity": 4,
+        "name": "[Adorable Lion's Roar] Sinon",
+        "weapon_type": "Bow"
+    },
+    "6002040": {
+        "midpoint": [
+            15,
+            135
+        ],
+        "rarity": 4,
+        "name": "[Hero's Strike] Kirito",
+        "weapon_type": "Passive"
+    },
+    "6002041": {
+        "midpoint": [
+            15,
+            135
+        ],
+        "rarity": 4,
+        "name": "[Prayerful Blade of Light] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6002042": {
+        "midpoint": [
+            15,
+            140
+        ],
+        "rarity": 4,
+        "name": "[World-Shaking Roar] Agil",
+        "weapon_type": "2H Axe"
+    },
+    "6002043": {
+        "midpoint": [
+            15,
+            132
+        ],
+        "rarity": 4,
+        "name": "[Mystery-Weaving Blessing] Lisbeth",
+        "weapon_type": "1H Club"
+    },
+    "6002056": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Melody of Nature's Power] Sinon",
+        "weapon_type": "Bow"
+    },
+    "6002057": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Flower Among the Ruins] Sinon",
+        "weapon_type": "Passive"
+    },
+    "6002062": {
+        "midpoint": [
+            15,
+            135
+        ],
+        "rarity": 4,
+        "name": "[To the Future We Carved] Sachi",
+        "weapon_type": "Passive"
+    },
+    "6002063": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Blossom in the Moonlight] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6002064": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Beyond the Field of Rebirth] Yuuki",
+        "weapon_type": "1H Sword"
+    },
+    "6002065": {
+        "midpoint": [
+            15,
+            134
+        ],
+        "rarity": 4,
+        "name": "[Rising Silver Radiance] Sachi",
+        "weapon_type": "2H Spear"
+    },
+    "6002067": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Dark Sword Unleashed] Eydis",
+        "weapon_type": "1H Sword"
+    },
+    "6002068": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[A Playful Holiday] Eydis",
+        "weapon_type": "Passive"
+    },
+    "6002069": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Sword of Bonds] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6002070": {
+        "midpoint": [
+            15,
+            135
+        ],
+        "rarity": 4,
+        "name": "[Joyful Kitchen] Asuna",
+        "weapon_type": "Passive"
+    },
+    "6002079": {
+        "midpoint": [
+            15,
+            135
+        ],
+        "rarity": 4,
+        "name": "[Shameful] Diavel",
+        "weapon_type": "Passive"
+    },
+    "6002080": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Hands Connecting Hearts] Silica",
+        "weapon_type": "Dagger"
+    },
+    "6002081": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Daring Assault] Silica",
+        "weapon_type": "Passive"
+    },
+    "6002082": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Blade Illuminating the Dark] Kirito",
+        "weapon_type": "1H Sword"
+    },
+    "6002083": {
+        "midpoint": [
+            15,
+            133
+        ],
+        "rarity": 4,
+        "name": "[Crystal Clear Breeze] Kirito",
+        "weapon_type": "Passive"
+    },
+    "6002084": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Descending Slash] Sanya",
+        "weapon_type": "1H Sword"
+    },
+    "6002085": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Witch of the Dark Night] Sanya",
+        "weapon_type": "Passive"
+    },
+    "6002086": {
+        "midpoint": [
+            15,
+            133
+        ],
+        "rarity": 4,
+        "name": "[Silver Ring of Bonds] Kirito",
+        "weapon_type": "Passive"
+    },
+    "6002087": {
+        "midpoint": [
+            15,
+            136
+        ],
+        "rarity": 4,
+        "name": "[Blessing Light by the Lake] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6002092": {
+        "midpoint": [
+            15,
+            140
+        ],
+        "rarity": 4,
+        "name": "[Flash of Strategy] Argo",
+        "weapon_type": "Passive"
+    },
+    "6002097": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Eternal Aurora Swordsman] Kirito",
+        "weapon_type": "1H Sword"
+    },
+    "6002098": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Lively Integrity Knight] Alice",
+        "weapon_type": "2H Axe"
+    },
+    "6002099": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Knowledge-Seeking Scholar] Eugeo",
+        "weapon_type": "Passive"
+    },
+    "6002100": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Princess & Little Companions] Silica",
+        "weapon_type": "Dagger"
+    },
+    "6002101": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Noble Flower of Thorns] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6002102": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Knight of Blazing Flame] Alice",
+        "weapon_type": "Passive"
+    },
+    "6002103": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Crimson Hyperresonant Sword] Leafa",
+        "weapon_type": "1H Sword"
+    },
+    "6002104": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Flashing Heavenly Oracle] Klein",
+        "weapon_type": "Passive"
+    },
+    "6002105": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Autumn Path Encounters] Yuuki",
+        "weapon_type": "Passive"
+    },
+    "6002106": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Forest & Birdsong] Sinon",
+        "weapon_type": "Bow"
+    },
+    "6002107": {
+        "midpoint": [
+            15,
+            134
+        ],
+        "rarity": 4,
+        "name": "[Golden Warmth] Lisbeth",
+        "weapon_type": "1H Club"
+    },
+    "6002108": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Warm Dappled Sunlight] Yui",
+        "weapon_type": "Dagger"
+    },
+    "6002109": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Desperate Trump Card] Kirito",
+        "weapon_type": "1H Sword"
+    },
+    "6002110": {
+        "midpoint": [
+            15,
+            133
+        ],
+        "rarity": 4,
+        "name": "[Villain's Composure] Heathcliff",
+        "weapon_type": "Passive"
+    },
+    "6002111": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Wind-Slicing Greatsword] Strea",
+        "weapon_type": "1H Sword"
+    },
+    "6002112": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Sweet Cozy Lounge] Strea",
+        "weapon_type": "Passive"
+    },
+    "6002113": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Inferno's Flash] Klein",
+        "weapon_type": "1H Sword"
+    },
+    "6002114": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Autumn Gentleman] Klein",
+        "weapon_type": "Passive"
+    },
+    "6002115": {
+        "midpoint": [
+            15,
+            140
+        ],
+        "rarity": 4,
+        "name": "[A Mind Bent on Rampage] Rano",
+        "weapon_type": "1H Sword"
+    },
+    "6002116": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Mighty Arm's Roaring Blow] Agil",
+        "weapon_type": "2H Axe"
+    },
+    "6002117": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Advancing Smash] Lisbeth",
+        "weapon_type": "1H Club"
+    },
+    "6002118": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Ground-Hugging Trajectory] Sinon",
+        "weapon_type": "Bow"
+    },
+    "6002119": {
+        "midpoint": [
+            15,
+            134
+        ],
+        "rarity": 4,
+        "name": "[Quiet Fighting Spirit] Sachi",
+        "weapon_type": "2H Spear"
+    },
+    "6002120": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Dashing Dagger User & Dragon] Silica",
+        "weapon_type": "Passive"
+    },
+    "6002121": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Blade Soaring Between] Kirito",
+        "weapon_type": "1H Sword"
+    },
+    "6002122": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Cage-Shattering Speed] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6002123": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Running the Virtual Wilds] Koharu",
+        "weapon_type": "Dagger"
+    },
+    "6002124": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Young Sage of Purification] Kirito",
+        "weapon_type": "Passive"
+    },
+    "6002125": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Water-Blessed Shooter] Sinon",
+        "weapon_type": "Bow"
+    },
+    "6002126": {
+        "midpoint": [
+            15,
+            143
+        ],
+        "rarity": 4,
+        "name": "[Fervent Swordsman of Fate] Eugeo",
+        "weapon_type": "1H Sword"
+    },
+    "6002127": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Lone Radiant Swordsman] Argo",
+        "weapon_type": "Passive"
+    },
+    "6002128": {
+        "midpoint": [
+            15,
+            136
+        ],
+        "rarity": 4,
+        "name": "[Drawn-Blade Protector] Koharu",
+        "weapon_type": "Passive"
+    },
+    "6002129": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Flower-Named Guardian] Eydis",
+        "weapon_type": "Passive"
+    },
+    "6002130": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Absolute Sword Beyond Time] Yuuki",
+        "weapon_type": "1H Sword"
+    },
+    "6002131": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Prayer-Healing Mage] Lisbeth",
+        "weapon_type": "1H Club"
     }
 }

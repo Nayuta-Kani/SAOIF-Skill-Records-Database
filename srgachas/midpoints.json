@@ -16972,5 +16972,41 @@
         "rarity": 4,
         "name": "[Pursuer Under a Frozen Moon] Argo",
         "weapon_type": "Passive"
+    },
+    "6001837": {
+        "midpoint": [
+            13,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Windpiercer] Mito",
+        "weapon_type": "Dagger"
+    },
+    "6001333": {
+        "midpoint": [
+            11,
+            138
+        ],
+        "rarity": 4,
+        "name": "[Together Until Sleep] Rain",
+        "weapon_type": "1H Rapier"
+    },
+    "6001373": {
+        "midpoint": [
+            3,
+            122
+        ],
+        "rarity": 4,
+        "name": "[Learning from Training] Sinon",
+        "weapon_type": "Passive"
+    },
+    "6002066": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[Flower in the Blue Moon] Yuna",
+        "weapon_type": "Passive"
     }
 }

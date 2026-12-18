@@ -17008,5 +17008,50 @@
         "rarity": 4,
         "name": "[Flower in the Blue Moon] Yuna",
         "weapon_type": "Passive"
+    },
+    "6001920": {
+        "midpoint": [
+            15,
+            128
+        ],
+        "rarity": 4,
+        "name": "[The Phoenix's Sanctuary] Asuna",
+        "weapon_type": "1H Rapier"
+    },
+    "6001921": {
+        "midpoint": [
+            15,
+            127
+        ],
+        "rarity": 4,
+        "name": "[With Wings of Purple Flame] Sinon",
+        "weapon_type": "Passive"
+    },
+    "6001922": {
+        "midpoint": [
+            15,
+            124
+        ],
+        "rarity": 4,
+        "name": "[The Phoenix's Blessing] Yui",
+        "weapon_type": "1H Sword"
+    },
+    "6001923": {
+        "midpoint": [
+            15,
+            141
+        ],
+        "rarity": 4,
+        "name": "[The Phoenix's Heavy Strike] Agil",
+        "weapon_type": "2H Axe"
+    },
+    "6002140": {
+        "midpoint": [
+            15,
+            142
+        ],
+        "rarity": 4,
+        "name": "[Ready For the Holy Night] Stilla",
+        "weapon_type": "Passive"
     }
 }
